@@ -1,3 +1,3 @@
 LogGrinder - кроссплатформенное приложение для просмотра json-логов Directum RX с расширенными возможностями поиска.
 
-![Main window](https://user-images.githubusercontent.com/49608104/213865716-dd15f56f-1f9d-449b-af3f-e63f5753bb84.png)
+![Main window](https://user-images.githubusercontent.com/49608104/214476665-ecded929-c2ae-4923-9765-6df73eea58dd.png)
